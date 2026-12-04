@@ -148,6 +148,12 @@ final class AppModel {
         return p
     }
 
+    /// 今日の level 面目（はじめての人の 1 面目は、手で作った短い面）
+    func dailyPuzzle(_ level: Int) -> Puzzle {
+        if level == 0 && !save.tutorialDone && (save.days[today]?.played ?? 0) == 0 { return DayPlan.tutorial }
+        return puzzle(day: today, level: level)
+    }
+
     func startDaily() {
         pressTick += 1
         let rec = todayRecord
@@ -155,7 +161,7 @@ final class AppModel {
             if isPro { activeSheet = .practice } else { activeSheet = .paywall }
             return
         }
-        begin(.daily(today, rec.played), puzzle: puzzle(day: today, level: rec.played))
+        begin(.daily(today, rec.played), puzzle: dailyPuzzle(rec.played))
     }
 
     func startPast(_ day: String) {
@@ -400,6 +406,14 @@ final class AppModel {
         guard let summary else { activeSheet = nil; return }
         activeSheet = nil
         self.summary = nil
+        // シートが閉じきってから次の面を出す（閉じかけのシートの下で、ボタンが押せない間をなくす）
+        Task { [weak self] in
+            try? await Task.sleep(for: .milliseconds(350))
+            self?.continueAfter(summary)
+        }
+    }
+
+    private func continueAfter(_ summary: Summary) {
         switch summary.kind {
         case .daily:
             if todayRecord.done { screen = .home } else { startDaily() }

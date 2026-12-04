@@ -77,7 +77,7 @@ struct HomeView: View {
 
     /// 今日来る動物（5 面ぶん）
     private var guests: some View {
-        let list = (0..<Rules.puzzlesPerDay).flatMap { model.puzzle(day: model.today, level: $0).tubs }
+        let list = (0..<Rules.puzzlesPerDay).flatMap { model.dailyPuzzle($0).tubs }
         return VStack(alignment: .leading, spacing: 8) {
             HStack {
                 Text(tr("今日のお客", "Today's guests")).font(Theme.label(15, .bold)).foregroundStyle(Theme.ink)

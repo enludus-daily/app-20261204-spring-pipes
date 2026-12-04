@@ -130,6 +130,20 @@ struct GeneratorTests {
         #expect(carelessWithin < 0.40, "考えずにつないで ±3 に入る: \(carelessWithin)")
     }
 
+    @Test func tutorialIsShortAndSolvable() {
+        let p = DayPlan.tutorial
+        #expect(Flow.temps(p, masks: p.solution) == [40])
+        var b = Board(p)
+        var steps = 0
+        while let h = b.hint(), steps < 10 {
+            b.apply(h)
+            steps += 1
+        }
+        #expect(steps == 4)
+        b.flow()
+        #expect(b.tubs == [.bathing(3)])
+    }
+
     @Test func practiceMountainsAllGenerate() {
         for m in Mountain.all {
             for level in 0..<Rules.puzzlesPerDay {

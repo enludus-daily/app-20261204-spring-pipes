@@ -191,7 +191,7 @@ enum Launch {
             model.selected = .elbow
         case "tutorial":
             model.save = SaveData()
-            advance(model, level: 0, steps: 2)
+            advance(model, level: 0, steps: 1, puzzle: DayPlan.tutorial)
             model.banner = tr("棚の管を選んで、雪の上のマスをタップ。置いた管はタップで回る", "Pick a pipe below, then tap the snow. Tap a pipe to turn it")
         case "flowed":
             // 最短に近いつなぎ方で流して、惜しい温度が出たところ

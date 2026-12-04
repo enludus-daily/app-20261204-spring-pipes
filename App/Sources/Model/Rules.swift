@@ -508,6 +508,24 @@ enum DayPlan {
         day &* 7919 &+ UInt64(level) &* 104_729 &+ 17
     }
 
+    /// はじめての 1 面（手で作った。源泉 82° と沢 10° を T 字で合わせて、まっすぐ下の湯船へ。好み 40°）
+    static let tutorial: Puzzle = {
+        let solution: [Int: Int] = [
+            Grid.index(2, 1): 5, Grid.index(1, 2): 10, Grid.index(2, 2): Dir.n.rawValue | Dir.w.rawValue | Dir.s.rawValue,
+            Grid.index(2, 3): 5, Grid.index(2, 4): 5, Grid.index(2, 5): 5, Grid.index(2, 6): 5,
+        ]
+        let straight = Piece(kind: .straight, rotation: 0, fixed: true)
+        let fixed: [Int: Piece] = [
+            Grid.index(2, 3): straight, Grid.index(2, 4): Piece(kind: .straight, rotation: 1, fixed: true),
+            Grid.index(2, 5): straight, Grid.index(2, 6): straight,
+        ]
+        return Puzzle(seed: 0, level: 0,
+                      sources: [Source(pos: Grid.index(2, 0), dir: .s, hot: true, temp: 82), Source(pos: Grid.index(0, 2), dir: .e, hot: false, temp: 10)],
+                      tubs: [Tub(pos: Grid.index(2, 7), dir: .n, target: 40, animal: 18)],
+                      rocks: [0, 5, 42, 47, Grid.index(4, 2), Grid.index(4, 5), Grid.index(1, 5)],
+                      solution: solution, fixed: fixed, shelf: [.straight, .straight, .tee, .elbow], attempts: 0)
+    }()
+
     static func puzzle(day: String, level: Int, pro: Bool = false) -> Puzzle? {
         Generator.make(seed: puzzleSeed(day: daySeed(day), level: level), level: level, pro: pro)
     }

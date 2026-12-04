@@ -13,8 +13,8 @@ enum MainFlow {
     static let launchArguments: [String] = ["-uiTestFresh"]
 
     /// 1 操作ずつ。各操作のあとに撮る。
-    /// 案内 3 ページ → 今日の 1 面目（2026-12-04：源泉 94°・沢 4°・好み 42°の湯船 1 つ）
-    /// → 棚の曲がり管を選ぶ → 9 手（木の輪の管を 3 つ回す・管を 6 つ置く）はヒントで進める → 流す → 結果
+    /// 案内 3 ページ → はじめての 1 面目（手で作った面：源泉 82°・沢 10°・カピバラ 40°）
+    /// → 棚のまっすぐの管を選ぶ → 4 手（木の輪の管を 1 つ回す・管を 3 つ置く）はヒントで進める → 流す → 結果
     /// → 次の湯（2 面目）→ ヒント → 戻す → ホームへ → 図鑑 → 閉じる → 過去の日 → 閉じる → 設定 → Pro → 閉じる
     /// （マスのタップは、マスの読み上げを VoiceOver のときだけにしたので、ここでは押さない。
     /// 遊ぶ画面の "main." は 4 つ（戻る・ヒント・戻す・流す）に絞る：1 操作ごとの検査が重く、iPhone 17 のジョブが 15 分で切れたため。2026-12-04）
@@ -23,8 +23,7 @@ enum MainFlow {
         .tap("main.onboardNext"),
         .tap("main.onboardStart"),
         .tap("main.daily"),
-        .tap("shelf.1"),
-        .tap("main.hint"), .tap("main.hint"), .tap("main.hint"), .tap("main.hint"), .tap("main.hint"),
+        .tap("shelf.0"),
         .tap("main.hint"), .tap("main.hint"), .tap("main.hint"), .tap("main.hint"),
         .tap("main.pour"),
         .tap("main.next"),
