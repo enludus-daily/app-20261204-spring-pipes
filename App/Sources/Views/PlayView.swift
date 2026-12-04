@@ -170,6 +170,8 @@ struct PieceIcon: View, Equatable {
     let kind: PieceKind
     let rotation: Int
     let size: CGFloat
+
+    nonisolated static func == (a: PieceIcon, b: PieceIcon) -> Bool { a.kind == b.kind && a.rotation == b.rotation && a.size == b.size }
     var body: some View {
         Canvas { ctx, s in
             let r = CGRect(x: (s.width - size) / 2, y: (s.height - size) / 2, width: size, height: size)
@@ -300,6 +302,8 @@ struct BoardView: View {
 struct SlopeLayer: View, Equatable {
     let rocks: Set<Int>
     let cell: CGFloat
+
+    nonisolated static func == (a: SlopeLayer, b: SlopeLayer) -> Bool { a.rocks == b.rocks && a.cell == b.cell }
 
     var body: some View {
         Canvas { ctx, _ in

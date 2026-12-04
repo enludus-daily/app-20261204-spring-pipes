@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// 動物の顔の表情
-enum Mood { case calm, happy, cold, sad }
+enum Mood: Sendable { case calm, happy, cold, sad }
 
 /// 雪山の部品を Canvas に描く（銅の管・木の湯船・源泉・沢・針葉樹・フェルトの動物）
 enum Paint {
@@ -476,10 +476,16 @@ enum Paint {
 /// 動物の顔（図鑑・結果・湯船の札）
 struct AnimalFace: View, Equatable {
     let animal: Animal
-    var mood: Mood = .calm
-    var locked = false
+    let mood: Mood
+    let locked: Bool
 
-    static func == (a: AnimalFace, b: AnimalFace) -> Bool { a.animal.id == b.animal.id && a.mood == b.mood && a.locked == b.locked }
+    init(animal: Animal, mood: Mood = .calm, locked: Bool = false) {
+        self.animal = animal
+        self.mood = mood
+        self.locked = locked
+    }
+
+    nonisolated static func == (a: AnimalFace, b: AnimalFace) -> Bool { a.animal.id == b.animal.id && a.mood == b.mood && a.locked == b.locked }
 
     var body: some View {
         Canvas { ctx, size in
