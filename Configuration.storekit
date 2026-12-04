@@ -1,0 +1,35 @@
+{
+  "identifier": "1A5E0027",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "480",
+      "familyShareable": true,
+      "internalID": "D5F00027-0001",
+      "localizations": [
+        {
+          "description": "練習の山 4・温度計・過去 30 日・動物 32",
+          "displayName": "ゆけむり配管 Pro",
+          "locale": "ja"
+        },
+        {
+          "description": "4 peaks, live thermometer, 30 days, 32 animals",
+          "displayName": "Warm Pipes Pro",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.enludus.daily.027.pro",
+      "referenceName": "Warm Pipes Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_locale": "ja_JP",
+    "_storefront": "JPN"
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

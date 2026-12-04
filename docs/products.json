@@ -3,15 +3,23 @@
   "products": [
     {
       "type": "NON_CONSUMABLE",
-      "productId": "com.enludus.daily.template.pro",
-      "referenceName": "Pro",
+      "productId": "com.enludus.daily.027.pro",
+      "referenceName": "Warm Pipes Pro",
       "price": 480,
       "familySharable": true,
-      "reviewNote": "Pro を買うと、すべての〇〇と詳しい振り返りが使えます。課金の画面は設定 > Pro から開けます。",
+      "reviewNote": "Pro を買うと、練習の山 4 つ（いくらでも遊べる）・温度計の常時表示・過去 30 日の面・動物 32 匹が使えます。課金の画面はホーム > Pro、または設定 > Pro を見る から開けます。",
       "reviewScreenshot": "docs/iap/paywall.png",
       "localizations": [
-        {"locale": "ja", "name": "Pro", "description": "すべての〇〇と詳しい振り返り"},
-        {"locale": "en-US", "name": "Pro", "description": "All 〇〇 and detailed reviews"}
+        {
+          "locale": "ja",
+          "name": "ゆけむり配管 Pro",
+          "description": "練習の山 4・温度計・過去 30 日・動物 32"
+        },
+        {
+          "locale": "en-US",
+          "name": "Warm Pipes Pro",
+          "description": "4 practice peaks, live thermometer, 30 past days, 32 animals"
+        }
       ]
     }
   ]

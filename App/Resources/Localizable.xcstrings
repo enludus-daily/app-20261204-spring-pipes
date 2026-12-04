@@ -1,17 +1,415 @@
 {
   "sourceLanguage": "ja",
   "strings": {
-    "はじめる": {
+    "%@ で Pro にする": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Get Pro for %@"
           }
         }
       }
     },
-    "リセット": {
+    "%@ に 湯が来ない": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: no water yet"
+          }
+        }
+      }
+    },
+    "%@ の湯 %d / %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %d / %d"
+          }
+        }
+      }
+    },
+    "%@ の湯船、好み %d°": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@'s tub, likes %d°"
+          }
+        }
+      }
+    },
+    "%@ の管、残り %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ pipe, %d left"
+          }
+        }
+      }
+    },
+    "%@ は あつい（%d°）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: too hot (%d°)"
+          }
+        }
+      }
+    },
+    "%@ は ぬるい（%d°）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: too cool (%d°)"
+          }
+        }
+      }
+    },
+    "%@、%d 回": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, %d visits"
+          }
+        }
+      }
+    },
+    "%@、好み %d°": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, likes %d°"
+          }
+        }
+      }
+    },
+    "%d / %d 匹に会った": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Met %d of %d"
+          }
+        }
+      }
+    },
+    "%d 列 %d 行": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Column %d, row %d"
+          }
+        }
+      }
+    },
+    "%d 匹": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d animals"
+          }
+        }
+      }
+    },
+    "%d 匹に会った": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Met %d"
+          }
+        }
+      }
+    },
+    "1 回の買い切り。広告もサブスクもありません": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One purchase. No ads, no subscription"
+          }
+        }
+      }
+    },
+    "1 面目は 1 つの湯船から。だんだん湯船と源が増えます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spring 1 has one tub. More tubs and sources come later"
+          }
+        }
+      }
+    },
+    "30 日ぶん": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last 30 days"
+          }
+        }
+      }
+    },
+    "4 つの山": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 mountains"
+          }
+        }
+      }
+    },
+    "Pro の動物（錠前）は、Pro の練習の山と過去の日に来ます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro animals (lock) visit in Pro practice and past days"
+          }
+        }
+      }
+    },
+    "Pro をお使いいただき、ありがとうございます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thanks for supporting Warm Pipes"
+          }
+        }
+      }
+    },
+    "Pro を見る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See Pro"
+          }
+        }
+      }
+    },
+    "Pro（購入済み）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro (owned)"
+          }
+        }
+      }
+    },
+    "T 字": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tee"
+          }
+        }
+      }
+    },
+    "±%d° を超えると帰る。3 回流しても合わなければ帰る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off by more than %d° and they leave. Still off after 3 pours? They leave"
+          }
+        }
+      }
+    },
+    "、入った 星 ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", soaking, stars "
+          }
+        }
+      }
+    },
+    "、帰った": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", went home"
+          }
+        }
+      }
+    },
+    "「また来るね」": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\"Maybe next time.\""
+          }
+        }
+      }
+    },
+    "あつめ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hot"
+          }
+        }
+      }
+    },
+    "あつめた星": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stars"
+          }
+        }
+      }
+    },
+    "あと %d 面。5 面目は湯船が 3 つ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d to go. Spring 5 has three tubs"
+          }
+        }
+      }
+    },
+    "ありがとう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thank you"
+          }
+        }
+      }
+    },
+    "ありがとうございます！": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thank you!"
+          }
+        }
+      }
+    },
+    "いまは購入できません": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchases aren't available right now"
+          }
+        }
+      }
+    },
+    "この管は もう棚にありません": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No more of this pipe on the shelf"
+          }
+        }
+      }
+    },
+    "つづき（%d / %d 面目）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue (%d / %d)"
+          }
+        }
+      }
+    },
+    "つながった湯と水は同じ量ずつ混ざって平均の温度に。湯は 1 マスで 2° 冷めます。沢の水は冷めません。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything feeding a tub mixes evenly. Hot water cools 2° per tile; snowmelt stays cold."
+          }
+        }
+      }
+    },
+    "つながった湯と水は同じ量ずつ混ざる（平均）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything that reaches a tub mixes evenly (average)"
+          }
+        }
+      }
+    },
+    "ぬるめ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lukewarm"
+          }
+        }
+      }
+    },
+    "はじめから": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
@@ -21,22 +419,1201 @@
         }
       }
     },
-    "1 たす": {
+    "はじめて": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add 1"
+            "value": "NEW"
           }
         }
       }
     },
-    "回数 %lld": {
+    "はじめる": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count %lld"
+            "value": "Let's go"
+          }
+        }
+      }
+    },
+    "ひんやり": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cool"
+          }
+        }
+      }
+    },
+    "ほかほか": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm"
+          }
+        }
+      }
+    },
+    "まだ会っていない": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not met yet"
+          }
+        }
+      }
+    },
+    "まっすぐ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Straight"
+          }
+        }
+      }
+    },
+    "みんな、ぽかぽか": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everyone's toasty"
+          }
+        }
+      }
+    },
+    "みんな帰ってしまった": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everyone went home"
+          }
+        }
+      }
+    },
+    "もう 1 面": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Another one"
+          }
+        }
+      }
+    },
+    "もっと遊ぶなら Pro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Want more? Pro"
+          }
+        }
+      }
+    },
+    "ゆけむり配管": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm Pipes"
+          }
+        }
+      }
+    },
+    "ゆけむり配管 Pro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm Pipes Pro"
+          }
+        }
+      }
+    },
+    "パンダ・カバ・ラッコ・アルパカなど 16 匹が来る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panda, hippo, sea otter, alpaca and 12 more"
+          }
+        }
+      }
+    },
+    "ヒント": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint"
+          }
+        }
+      }
+    },
+    "ヒント %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint %d"
+          }
+        }
+      }
+    },
+    "ヒントは 1 日 %d 回。答えの管を 1 つ直す": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d hints a day. Each fixes one tile"
+          }
+        }
+      }
+    },
+    "ヒント：光ったマスを直しました（今日あと %d 回）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint: fixed the glowing tile (%d left today)"
+          }
+        }
+      }
+    },
+    "プライバシーポリシー": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy policy"
+          }
+        }
+      }
+    },
+    "ホーム": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home"
+          }
+        }
+      }
+    },
+    "ホームへ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back home"
+          }
+        }
+      }
+    },
+    "・": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · "
+          }
+        }
+      }
+    },
+    "下の棚から、置く管を選んでください": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a pipe from the shelf below first"
+          }
+        }
+      }
+    },
+    "今日の 5 面": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's 5 springs"
+          }
+        }
+      }
+    },
+    "今日の 5 面おしまい。%d 日つづけています": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All five done. %d-day streak"
+          }
+        }
+      }
+    },
+    "今日の 5 面のうち %d 面": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d of 5 springs done today"
+          }
+        }
+      }
+    },
+    "今日の 5 面はおしまい・Pro を見る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All 5 done · See Pro"
+          }
+        }
+      }
+    },
+    "今日の 5 面はおしまい・練習へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All 5 done · Practice"
+          }
+        }
+      }
+    },
+    "今日のお客": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's guests"
+          }
+        }
+      }
+    },
+    "今日のヒントは使いきりました": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hints left today"
+          }
+        }
+      }
+    },
+    "今日の湯 %d / %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today %d / %d"
+          }
+        }
+      }
+    },
+    "今日の湯を引く": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start today's springs"
+          }
+        }
+      }
+    },
+    "今日は %d 匹があたたまりました。また明日、新しい 5 面が届きます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d animals warmed up today. Five new springs arrive tomorrow"
+          }
+        }
+      }
+    },
+    "会った動物": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animals met"
+          }
+        }
+      }
+    },
+    "前 %d°": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "was %d°"
+          }
+        }
+      }
+    },
+    "効果音": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound effects"
+          }
+        }
+      }
+    },
+    "動物が 16 → 32 匹": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "16 → 32 animals"
+          }
+        }
+      }
+    },
+    "動物の図鑑": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animal book"
+          }
+        }
+      }
+    },
+    "動物の好みの温度に": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Match each animal's favorite temperature"
+          }
+        }
+      }
+    },
+    "合流すると混ざり、遠いと冷める": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pipes that meet mix. Long pipes cool"
+          }
+        }
+      }
+    },
+    "図鑑": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animal book"
+          }
+        }
+      }
+    },
+    "好み": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Likes"
+          }
+        }
+      }
+    },
+    "好み %d°": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Likes %d°"
+          }
+        }
+      }
+    },
+    "好みの ±1° で ★3・±2° で ★2・±3° で ★1": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "±1° for ★3, ±2° for ★2, ±3° for ★1"
+          }
+        }
+      }
+    },
+    "好みの ±3° なら入って星。±10° を超えると帰ってしまいます。流せるのは 1 面 3 回まで。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Within ±3° they hop in for stars. Off by more than 10° and they leave. You get three pours per spring."
+          }
+        }
+      }
+    },
+    "帰った": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Went home"
+          }
+        }
+      }
+    },
+    "復元しました": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restored"
+          }
+        }
+      }
+    },
+    "復元できる購入はありませんでした": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No purchases to restore"
+          }
+        }
+      }
+    },
+    "忙しかった日のぶんも、あとから遊べる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catch up on the days you missed"
+          }
+        }
+      }
+    },
+    "戻す": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "承認を待っています": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for approval"
+          }
+        }
+      }
+    },
+    "振動": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haptics"
+          }
+        }
+      }
+    },
+    "明日は、また新しい山の湯と動物たちが待っています": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New springs and animals arrive tomorrow"
+          }
+        }
+      }
+    },
+    "星 %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stars %d"
+          }
+        }
+      }
+    },
+    "星 %d / %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d of %d stars"
+          }
+        }
+      }
+    },
+    "曲がり": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bend"
+          }
+        }
+      }
+    },
+    "木": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tree"
+          }
+        }
+      }
+    },
+    "木の輪の管は、回せますが動かせません": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pipes with wooden rings turn but can't move"
+          }
+        }
+      }
+    },
+    "棚から銅の管を雪の上に置き、タップで回して、湯船の口までつなぎます。木の輪の管は回せますが動かせません。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Place copper pipes from the shelf, tap to turn them, and connect them to the tub. Pipes with wooden rings turn but stay put."
+          }
+        }
+      }
+    },
+    "棚の管を選んで、雪の上のマスをタップ。置いた管はタップで回る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick a pipe below, then tap the snow. Tap a pipe to turn it"
+          }
+        }
+      }
+    },
+    "次の湯へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next spring"
+          }
+        }
+      }
+    },
+    "次へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "毎日の 5 面・図鑑の 16 匹・続けた日数は、ずっと無料です。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The daily five, 16 animals and your streak stay free forever."
+          }
+        }
+      }
+    },
+    "毎日の面でも温度計を出す（Pro）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live thermometer in daily springs (Pro)"
+          }
+        }
+      }
+    },
+    "氷水": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icy"
+          }
+        }
+      }
+    },
+    "沢 %d°": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stream %d°"
+          }
+        }
+      }
+    },
+    "流す前から、湯船に着く温度の見込みが出ます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shows the expected tub temperature before you pour"
+          }
+        }
+      }
+    },
+    "流す前に、湯船に着く温度の見込みが分かる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See the expected temperature before you pour"
+          }
+        }
+      }
+    },
+    "流す（あと %d）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour (%d left)"
+          }
+        }
+      }
+    },
+    "流せる回数 あと %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d pours left"
+          }
+        }
+      }
+    },
+    "混ぜ方と冷め方": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mixing & cooling"
+          }
+        }
+      }
+    },
+    "温度計がいつも見える": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live thermometer"
+          }
+        }
+      }
+    },
+    "温度計がいつも見える。いくらでも遊べます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live thermometer on. Play as much as you like"
+          }
+        }
+      }
+    },
+    "湯なし": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No water"
+          }
+        }
+      }
+    },
+    "湯は 1 マスで %d° 冷める。沢の水は冷めない": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hot water cools %d° per tile; stream water doesn't"
+          }
+        }
+      }
+    },
+    "湯は 1 マスで %d° 冷める・±%d° で入る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hot water cools %d° per tile · ±%d° to soak"
+          }
+        }
+      }
+    },
+    "湯船につながった！ 温度が合いそうなら「流す」": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected! Tap Pour when the mix looks right"
+          }
+        }
+      }
+    },
+    "湯船に入れた子がいる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some hopped in"
+          }
+        }
+      }
+    },
+    "源泉 %d°": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hot spring %d°"
+          }
+        }
+      }
+    },
+    "源泉 %d〜%d°・沢 %d〜%d°": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Springs %d–%d° · Streams %d–%d°"
+          }
+        }
+      }
+    },
+    "源泉と沢の温度の幅が山ごとに違う。いくらでも遊べる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each has its own spring temperatures. Unlimited springs"
+          }
+        }
+      }
+    },
+    "源泉と沢を、管でつなぐ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pipe the springs to the tubs"
+          }
+        }
+      }
+    },
+    "源泉（湯）と沢（水）を、湯船の口までつなごう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link the hot spring and the stream to the tub"
+          }
+        }
+      }
+    },
+    "火山・氷河・森の練習、温度計、過去 30 日、動物 32 匹": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volcano, glacier & forest practice, live thermometer, 30 past days, 32 animals"
+          }
+        }
+      }
+    },
+    "管はタップで回す・長押しで棚に戻す・棚から引っぱって置ける": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to turn · hold to return · drag from the shelf to place"
+          }
+        }
+      }
+    },
+    "管はタップで回る・長押しで棚に戻す": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap a pipe to turn · hold to put it back"
+          }
+        }
+      }
+    },
+    "管は答えのとおりです。流してみよう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pipes match the answer. Try pouring"
+          }
+        }
+      }
+    },
+    "続けた日": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Day streak"
+          }
+        }
+      }
+    },
+    "練習の山": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice peaks"
+          }
+        }
+      }
+    },
+    "練習の山が 4 つ（雪山・火山・氷河・森）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 practice peaks: snow, volcano, glacier, forest"
+          }
+        }
+      }
+    },
+    "練習・%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice · %@"
+          }
+        }
+      }
+    },
+    "見のがした日の 5 面を遊べます（Pro）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play the five springs of days you missed (Pro)"
+          }
+        }
+      }
+    },
+    "設定": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "読み込み中…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading…"
+          }
+        }
+      }
+    },
+    "買い切り": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One-time"
+          }
+        }
+      }
+    },
+    "購入できませんでした。時間をおいてもう一度": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase failed. Please try again later"
+          }
+        }
+      }
+    },
+    "購入を復元": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore purchases"
+          }
+        }
+      }
+    },
+    "通信のよい所で、あとで開き直してください。毎日の 5 面はそのまま遊べます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again later with a connection. The daily five are still free to play"
+          }
+        }
+      }
+    },
+    "遊び方": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to play"
+          }
+        }
+      }
+    },
+    "遊び方をもう一度見る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to play"
+          }
+        }
+      }
+    },
+    "遊んだ記録は端末の中だけ。外には送りません": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your progress stays on this device. Nothing is sent anywhere"
+          }
+        }
+      }
+    },
+    "遊んだ記録は端末の中だけに保存します。集めるデータはありません。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progress is saved only on this device. We collect no data."
+          }
+        }
+      }
+    },
+    "過去 30 日の 5 面（150 面）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The last 30 days (150 springs)"
+          }
+        }
+      }
+    },
+    "過去 30 日の 5 面（150 面）は Pro で遊べます。続けた日数には数えません。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro unlocks the last 30 days (150 springs). They don't count toward your streak."
+          }
+        }
+      }
+    },
+    "過去の日": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Past days"
+          }
+        }
+      }
+    },
+    "閉じる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "雪": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snow"
+          }
+        }
+      }
+    },
+    "雪山の湯と沢の水を混ぜて、動物をあたためる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mix hot springs and snowmelt to warm the animals"
+          }
+        }
+      }
+    },
+    "音・振動・Pro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound · Haptics · Pro"
+          }
+        }
+      }
+    },
+    "（動かせない）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " (fixed)"
           }
         }
       }

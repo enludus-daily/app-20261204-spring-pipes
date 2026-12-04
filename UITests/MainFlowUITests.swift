@@ -13,10 +13,31 @@ enum MainFlow {
     static let launchArguments: [String] = ["-uiTestFresh"]
 
     /// 1 操作ずつ。各操作のあとに撮る。
+    /// 案内 3 ページ → 今日の 1 面目（2026-12-04：源泉 94°・沢 4°・カピバラ 42°の湯船 1 つ）
+    /// → 棚の曲がり管を選んでマス 20 に置く（向きもそのまま正しい）→ 木の輪の管（マス 15）を回す
+    /// → 残りの 7 手はヒントで進める → 流す → 結果 → 次の湯（2 面目）→ ヒント → 戻す → ホームへ
+    /// → 図鑑 → 閉じる → 過去の日 → 閉じる → 設定 → Pro → 閉じる
     static let steps: [Step] = [
-        .tap("main.increment"),
-        .tap("main.increment"),
-        .tap("main.reset"),
+        .tap("main.onboardNext"),
+        .tap("main.onboardNext"),
+        .tap("main.onboardStart"),
+        .tap("main.daily"),
+        .tap("main.shelf.1"), .tap("cell.20"),
+        .tap("cell.15"),
+        .tap("main.hint"), .tap("main.hint"), .tap("main.hint"), .tap("main.hint"),
+        .tap("main.hint"), .tap("main.hint"), .tap("main.hint"),
+        .tap("main.pour"),
+        .tap("main.next"),
+        .tap("main.hint"),
+        .tap("main.undo"),
+        .tap("main.quit"),
+        .tap("main.book"),
+        .tap("main.close"),
+        .tap("main.days"),
+        .tap("main.close"),
+        .tap("main.settings"),
+        .tap("main.seePro"),
+        .tap("main.close"),
     ]
 }
 
