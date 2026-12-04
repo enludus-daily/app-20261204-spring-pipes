@@ -102,7 +102,7 @@ struct PlayView: View {
                     .accessibilityLabel(trf("%@ の管、残り %d", "%@ pipe, %d left", kind.name, model.board.shelfLeft(kind)))
                     .accessibilityAddTraits(model.selected == kind ? [.isButton, .isSelected] : .isButton)
                     .accessibilityAction { model.select(kind) }
-                    .accessibilityIdentifier("main.shelf.\(kind.rawValue)")
+                    .accessibilityIdentifier("shelf.\(kind.rawValue)")
             }
             Button {
                 model.hint()
@@ -521,7 +521,7 @@ struct BottomBar: View {
             Button(tr("はじめから", "Reset")) { model.resetBoard() }
                 .buttonStyle(WoodButtonStyle())
                 .frame(width: 96)
-                .accessibilityIdentifier("main.reset")
+                .accessibilityIdentifier("play.reset")
             Button {
                 model.pour()
             } label: {
