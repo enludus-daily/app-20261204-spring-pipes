@@ -1,21 +1,21 @@
 {
   "_doc": "App Store Connect に API で入れる情報（.github/workflows/asc.yml の metadata が読む）。文字数：name・subtitle 30、keywords 100（カンマ区切り）、promotionalText 170、description 4000。カテゴリの ID は EDUCATION・PRODUCTIVITY・UTILITIES・LIFESTYLE・HEALTH_AND_FITNESS など。審査への提出と App プライバシーの申告は本人が行う。",
   "locale": "ja",
-  "name": "",
-  "subtitle": "",
-  "primaryCategory": "",
+  "name": "ゆけむり配管：雪山の動物の湯",
+  "subtitle": "湯と水を混ぜる配管パズル",
+  "primaryCategory": "GAMES",
   "secondaryCategory": "",
   "supportUrl": "https://github.com/enludus-daily/app-20261204-spring-pipes/issues",
   "privacyPolicyUrl": "https://github.com/enludus-daily/app-20261204-spring-pipes/blob/main/PRIVACY.md",
-  "keywords": "",
-  "promotionalText": "",
-  "description": "",
-  "whatToTest": "",
+  "keywords": "配管,パイプ,パズル,温泉,露天風呂,動物,カピバラ,温度,脳トレ,毎日,雪山,つなぐ,ロジック",
+  "promotionalText": "熱い源泉と冷たい沢の水を管でつなぎ、合流で混ぜて、カピバラは 38°、ペンギンは 8° に。毎日 5 面、雪山の動物たちをあたためよう。",
+  "description": "雪山の源泉と沢の水を、銅の管で湯船まで引く配管パズルです。\n\nつながった湯と水は同じ量ずつ混ざり、湯は 1 マス流れるごとに 2° 冷めます。どの源を、どのくらいの長さでつなぐか。動物ごとの好きな温度に合わせましょう。\n\n■ 遊び方\n・棚の管（まっすぐ・曲がり・T 字）を雪の上に置き、タップで回す\n・源泉（58〜94°）と沢（4〜16°）を湯船につなぐ\n・流せるのは 1 面 3 回。好みの ±3° なら動物が入って星がもらえる\n・±10° を超えると帰ってしまう\n\n■ 毎日\n・毎日 5 面（だれでも同じ面）。山道を登ると山小屋に着きます\n・続けた日数とあつめた星\n・動物の図鑑：ペンギン、シロクマ、カワウソ、カピバラ、ニホンザル… 温度の好みは 5 つの帯\n\n■ Pro（買い切り）\n・練習の山 4 つ（雪山・火山・氷河・森）をいくらでも\n・温度計がいつも見える\n・過去 30 日の 5 面\n・動物が 32 匹に\n\n広告もアカウントもありません。遊んだ記録は端末の中だけに保存します。",
+  "whatToTest": "ホームの「今日の湯を引く」→ 棚の管を選んでマスに置く・タップで回す・長押しで戻す → 流す → 結果。ヒント（1 日 3 回）、図鑑、設定 > Pro を見る（購入・復元）、Pro では練習の山と過去の日を確かめてください。",
   "en-US": {
-    "name": "",
-    "subtitle": "",
-    "keywords": "",
-    "promotionalText": "",
-    "description": ""
+    "name": "Warm Pipes: Snowy Animal Spa",
+    "subtitle": "Mix hot & cold pipe puzzles",
+    "keywords": "pipe,puzzle,plumber,connect,hot spring,spa,animals,capybara,temperature,logic,daily,brain,snow",
+    "promotionalText": "Pipe hot springs and icy snowmelt to wooden tubs, mix them right, and warm up capybaras, penguins and snow monkeys. Five fresh springs every day.",
+    "description": "Warm Pipes is a pipe-connecting puzzle on a snowy mountain.\n\nWater from every source that reaches a tub mixes evenly, and hot water cools 2° for each tile it travels. Pick which springs to connect, and how long the pipes should be, to hit each animal's favorite temperature.\n\nHOW TO PLAY\n- Place straight, bend and tee pipes from the shelf, then tap to turn them\n- Connect hot springs (58–94°) and snowmelt streams (4–16°) to the tubs\n- Three pours per spring. Within ±3° and the animal hops in for stars\n- Off by more than 10°? They go home\n\nEVERY DAY\n- Five new springs a day, the same for everyone\n- Day streak and stars\n- An animal book: penguin, polar bear, otter, capybara, snow monkey and more across five temperature bands\n\nPRO (ONE-TIME PURCHASE)\n- Four practice peaks (snow, volcano, glacier, forest), unlimited\n- A live thermometer\n- The last 30 days of springs\n- 32 animals\n\nNo ads, no account. Your progress stays on your device."
   }
 }

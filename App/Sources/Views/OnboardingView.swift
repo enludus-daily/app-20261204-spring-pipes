@@ -13,6 +13,7 @@ struct OnboardingView: View {
                     Text(tr("ゆけむり配管", "Warm Pipes"))
                         .font(Theme.title(30))
                         .foregroundStyle(Theme.ink)
+                        .shadow(color: Theme.snow.opacity(0.9), radius: 6)
                         .padding(20)
                 }
             VStack(alignment: .leading, spacing: 14) {

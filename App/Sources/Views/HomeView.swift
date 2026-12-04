@@ -16,6 +16,8 @@ struct HomeView: View {
                     guests
                 }
                 .padding(.bottom, 16)
+                .frame(maxWidth: 620)
+                .frame(maxWidth: .infinity)
             }
             .scrollBounceBehavior(.basedOnSize)
         }
@@ -52,6 +54,7 @@ struct HomeView: View {
                 Text(tr("ゆけむり配管", "Warm Pipes"))
                     .font(Theme.title(34))
                     .foregroundStyle(Theme.ink)
+                    .shadow(color: Theme.snow.opacity(0.9), radius: 6)
                     .kerning(-0.5)
                 Text(tr("雪山の湯と沢の水を混ぜて、動物をあたためる", "Mix hot springs and snowmelt to warm the animals"))
                     .font(Theme.label(13, .medium))

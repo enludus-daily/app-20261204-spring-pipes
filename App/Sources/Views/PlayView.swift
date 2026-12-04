@@ -52,10 +52,9 @@ struct PlayView: View {
             boardArea
             VStack(spacing: 10) {
                 PlayTopBar()
-                ScrollView {
-                    TubStrip(compact: false)
-                }
+                TubStrip(compact: false)
                 BannerLine()
+                Spacer(minLength: 0)
                 shelf
                 BottomBar()
             }
@@ -70,7 +69,7 @@ struct PlayView: View {
             BoardView(cell: cell)
                 .frame(width: cell * CGFloat(Grid.width), height: cell * CGFloat(Grid.height))
                 .onGeometryChange(for: CGRect.self) { $0.frame(in: .named("play")) } action: { boardFrame = $0 }
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: sizeClass == .regular ? .top : .center)
         }
     }
 
@@ -188,9 +187,15 @@ struct BoardView: View {
     var body: some View {
         let animating = !model.still && !model.reduceMotion && !model.uiTest && model.activeSheet == nil && model.screen == .play
         ZStack(alignment: .topLeading) {
-            TimelineView(.animation(minimumInterval: 0.1, paused: !animating)) { tl in
-                let t = animating ? tl.date.timeIntervalSinceReferenceDate : 0
-                Canvas { ctx, _ in paint(ctx, t: t, now: tl.date) }
+            Group {
+                if animating {
+                    TimelineView(.animation(minimumInterval: 0.1)) { tl in
+                        Canvas { ctx, _ in paint(ctx, t: tl.date.timeIntervalSinceReferenceDate, now: tl.date) }
+                    }
+                } else {
+                    // 止めている間（撮影・UI テスト・シート・動きを減らす）は 1 回だけ描く
+                    Canvas { ctx, _ in paint(ctx, t: 0, now: .distantFuture) }
+                }
             }
             .accessibilityHidden(true)
             // マスを押す所（見えない）
@@ -199,6 +204,7 @@ struct BoardView: View {
                     HStack(spacing: 0) {
                         ForEach(0..<Grid.width, id: \.self) { x in
                             let i = Grid.index(x, y)
+                            let open = model.puzzle.isOpenSnow(i)
                             Rectangle()
                                 .fill(Color.white.opacity(0.001))
                                 .frame(width: cell, height: cell)
@@ -206,10 +212,11 @@ struct BoardView: View {
                                 .onTapGesture { model.tapCell(i) }
                                 .onLongPressGesture(minimumDuration: 0.45) { model.lift(i) }
                                 .accessibilityElement(children: .ignore)
-                                .accessibilityLabel(cellLabel(i))
+                                .accessibilityLabel(open ? cellLabel(i) : "")
                                 .accessibilityAddTraits(.isButton)
                                 .accessibilityAction { model.tapCell(i) }
                                 .accessibilityIdentifier("cell.\(i)")
+                                .accessibilityHidden(!open)
                         }
                     }
                 }
@@ -273,9 +280,9 @@ struct BoardView: View {
             if case .bathing = state { temp = board.lastTemps[i] } else if board.filled { temp = board.lastTemps[i] }
             Paint.tub(ctx, rect(tub.pos), tub: tub, state: state, water: temp, t: t, shiver: state == .waiting)
             let r = rect(tub.pos)
-            Paint.tag(ctx, temp: tub.target, at: CGPoint(x: r.midX, y: r.maxY - s * 0.11), size: s)
+            Paint.tag(ctx, temp: tub.target, at: CGPoint(x: r.midX + s * 0.24, y: r.minY + s * 0.14), size: s * 0.85)
             if state == .waiting, let v = live.indices.contains(i) ? live[i] : nil {
-                Paint.tag(ctx, temp: v, at: CGPoint(x: r.midX + s * 0.28, y: r.minY + s * 0.1), size: s * 0.8, prefix: "→")
+                Paint.tag(ctx, temp: v, at: CGPoint(x: r.midX, y: r.maxY - s * 0.1), size: s * 0.8, prefix: "→")
             }
         }
         if let h = model.hintCell {

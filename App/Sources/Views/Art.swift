@@ -108,10 +108,12 @@ enum Paint {
             ctx.fill(Path(ellipseIn: hub.insetBy(dx: 1.5, dy: 1.5)), with: .color(Theme.copper))
         }
         if let water {
-            ctx.stroke(path, with: .color(water), style: StrokeStyle(lineWidth: w * 0.5, lineCap: .round, lineJoin: .round))
+            // 管の中の湯：濃い銅の溝の中に、温度の色の湯と白い流れ
+            ctx.stroke(path, with: .color(Theme.firDeep.opacity(0.85)), style: StrokeStyle(lineWidth: w * 0.66, lineCap: .butt, lineJoin: .round))
+            ctx.stroke(path, with: .color(water), style: StrokeStyle(lineWidth: w * 0.5, lineCap: .butt, lineJoin: .round))
             var shine = ctx
-            shine.opacity = 0.5
-            shine.stroke(path, with: .color(.white), style: StrokeStyle(lineWidth: w * 0.12, lineCap: .round, lineJoin: .round, dash: [w * 0.5, w * 0.9], dashPhase: -progress * w * 4))
+            shine.opacity = 0.85
+            shine.stroke(path, with: .color(.white), style: StrokeStyle(lineWidth: w * 0.13, lineCap: .round, lineJoin: .round, dash: [w * 0.45, w * 0.8], dashPhase: -progress * w * 4))
         } else {
             var hi = ctx
             hi.translateBy(x: -w * 0.16, y: -w * 0.16)
@@ -268,13 +270,13 @@ enum Paint {
         switch state {
         case .bathing:
             // 湯につかった顔
-            animalFace(ctx, animal, center: CGPoint(x: r.midX, y: inner.midY - s * 0.06), radius: s * 0.19, mood: .happy)
+            animalFace(ctx, animal, center: CGPoint(x: r.midX, y: inner.midY - s * 0.08), radius: s * 0.22, mood: .happy)
             ctx.fill(Path(ellipseIn: CGRect(x: inner.minX + s * 0.05, y: inner.midY - s * 0.005, width: inner.width - s * 0.1, height: inner.height * 0.55)), with: .color(waterColor))
             ctx.stroke(Path(ellipseIn: rim), with: .color(Theme.woodDeep), lineWidth: 2)
             steam(ctx, base: CGPoint(x: r.midX, y: inner.minY - s * 0.12), height: s * 0.28, spread: s * 0.16, t: t, count: 2)
         case .waiting:
             let dx = shiver ? CGFloat(sin(t * 30)) * 1.2 : 0
-            animalFace(ctx, animal, center: CGPoint(x: r.midX + dx, y: r.minY + s * 0.24), radius: s * 0.17, mood: .cold)
+            animalFace(ctx, animal, center: CGPoint(x: r.midX - s * 0.2 + dx, y: r.minY + s * 0.27), radius: s * 0.2, mood: .cold)
         case .left:
             // 帰ったあとの足あと
             for k in 0..<3 {
@@ -457,8 +459,8 @@ enum Paint {
         near.closeSubpath()
         ctx.fill(near, with: .color(Theme.ridgeNear))
         // 尾根の針葉樹
-        for k in 0..<9 {
-            let x = size.width * (0.04 + CGFloat(k) * 0.115)
+        for k in 0..<5 {
+            let x = size.width * (0.58 + CGFloat(k) * 0.09)
             let base = size.height * (0.8 - CGFloat(k % 3) * 0.03)
             let h = size.height * (0.12 + CGFloat((k * 7) % 4) * 0.02)
             var tri = Path()

@@ -4,25 +4,25 @@
 
 | 項目 | 内容 |
 |---|---|
-| Bundle ID | com.enludus.daily.___ |
-| アプリ名 | （毎日のセッションが決める。本人の許可 2026-11-04） |
+| Bundle ID | com.enludus.daily.027 |
+| アプリ名 | ゆけむり配管：雪山の動物の湯 / Warm Pipes: Snowy Animal Spa |
 | サポート URL | https://github.com/enludus-daily/app-20261204-spring-pipes/issues |
 | プライバシーポリシー URL | https://github.com/enludus-daily/app-20261204-spring-pipes/blob/main/PRIVACY.md |
-| 年齢区分の答え | （暴力・ギャンブル・Web 閲覧・生成 AI などの有無。API では入れないので本人が入力） |
+| 年齢区分の答え | すべて「なし」の想定（暴力・ギャンブル・Web 閲覧・生成 AI・ユーザー間の交流なし）。4+ |
 | 輸出コンプライアンス | `ITSAppUsesNonExemptEncryption = NO`（標準の暗号だけ。ビルドの答えは asc が NO で入れる） |
 
 ## 審査の危険
 
-- 4.3(b) の種類に当たらない理由：
-- 既存のアプリとの意味のある違い：
-- 長く使える価値（4.2）：
-- 他社の名前・商標・見た目を使っていないか：
-- Apple Intelligence を使う場合、使えない端末での動き：
+- 4.3(b) の種類に当たらない理由：懐中電灯・効果音・占いなどではなく、決まりと面の生成を持つパズルゲーム
+- 既存のアプリとの意味のある違い：配管パズルに「合流で温度が平均に混ざる・管の長さで冷める・動物ごとの好みの温度」の決まりを足した。先行（パイプマスター・Connect Pipes・水道管接続パズル）にない
+- 長く使える価値（4.2）：毎日 5 面（日付の種）・続けた日数・図鑑 16/32 匹・Pro の練習の山 4 つ
+- 他社の名前・商標・見た目を使っていないか：使っていない（絵はすべて Canvas の自作。動物は一般名）
+- Apple Intelligence：使わない
 
 ## 収益の道筋（本人が選ぶ）
 
-- 候補：なし / 投げ銭（StoreKit 2）/ 買い切り（StoreKit 2）/ 広告（AdMob。公開後に AdMob の登録・審査・app-ads.txt・プライバシー申告の変更が要る）
-- 理由：
+- 買い切りの Pro ¥480（`com.enludus.daily.027.pro`、StoreKit 2）。広告なし
+- 理由と勝算の表：README の「課金」
 
 ## App プライバシーの答え（下書き。申告は本人。公開 API がない）
 
