@@ -147,6 +147,7 @@ struct ShelfTile: View {
                 .fill(selected ? Theme.woodLight.opacity(0.55) : Theme.paper)
                 .overlay(RoundedRectangle(cornerRadius: Theme.radiusM, style: .continuous).stroke(selected ? Theme.copperDeep : Theme.snowDeep, lineWidth: selected ? 2.5 : 1))
             PieceIcon(kind: kind, rotation: 0, size: 46)
+                .equatable()
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
                 .opacity(count > 0 ? 1 : 0.3)
             Text(verbatim: "×\(count)")
@@ -165,7 +166,7 @@ struct ShelfTile: View {
 }
 
 /// 管の絵（棚・ドラッグ中）
-struct PieceIcon: View {
+struct PieceIcon: View, Equatable {
     let kind: PieceKind
     let rotation: Int
     let size: CGFloat
@@ -188,6 +189,8 @@ struct BoardView: View {
     var body: some View {
         let animating = !model.still && !model.reduceMotion && !model.uiTest && model.activeSheet == nil && model.screen == .play
         ZStack(alignment: .topLeading) {
+            // 雪と木は面が変わったときだけ描く
+            SlopeLayer(rocks: model.puzzle.rocks, cell: cell).equatable()
             Group {
                 if animating {
                     TimelineView(.animation(minimumInterval: 0.1)) { tl in
@@ -255,12 +258,6 @@ struct BoardView: View {
             let (x, y) = Grid.xy(i)
             return CGRect(x: CGFloat(x) * s, y: CGFloat(y) * s, width: s, height: s)
         }
-        for i in 0..<Grid.count { Paint.snowTile(ctx, rect(i), i) }
-        for i in p.rocks.sorted() {
-            let (x, y) = Grid.xy(i)
-            let corner = (x == 0 || x == Grid.width - 1) && (y == 0 || y == Grid.height - 1)
-            if !corner && i % 3 == 0 { Paint.boulder(ctx, rect(i)) } else { Paint.tree(ctx, rect(i), tall: i % 2 == 0) }
-        }
         // 湯の入った管（流したあと）
         let water: [Int: CellWater] = board.filled ? Flow.water(p, masks: board.masks) : [:]
         var reach = Int.max
@@ -296,6 +293,29 @@ struct BoardView: View {
         if let w = model.shakeCell {
             ctx.stroke(Path(roundedRect: rect(w).insetBy(dx: 2, dy: 2), cornerRadius: 8), with: .color(Theme.alert.opacity(0.6)), lineWidth: 2)
         }
+    }
+}
+
+/// 雪の斜面と木（面が変わったときだけ描き直す）
+struct SlopeLayer: View, Equatable {
+    let rocks: Set<Int>
+    let cell: CGFloat
+
+    var body: some View {
+        Canvas { ctx, _ in
+            let s = cell
+            func rect(_ i: Int) -> CGRect {
+                let (x, y) = Grid.xy(i)
+                return CGRect(x: CGFloat(x) * s, y: CGFloat(y) * s, width: s, height: s)
+            }
+            for i in 0..<Grid.count { Paint.snowTile(ctx, rect(i), i) }
+            for i in rocks.sorted() {
+                let (x, y) = Grid.xy(i)
+                let corner = (x == 0 || x == Grid.width - 1) && (y == 0 || y == Grid.height - 1)
+                if !corner && i % 3 == 0 { Paint.boulder(ctx, rect(i)) } else { Paint.tree(ctx, rect(i), tall: i % 2 == 0) }
+            }
+        }
+        .accessibilityHidden(true)
     }
 }
 
@@ -391,6 +411,7 @@ struct TubChip: View {
         let animal = Animals.all[tub.animal]
         HStack(spacing: 6) {
             AnimalFace(animal: animal, mood: mood)
+                .equatable()
                 .frame(width: compact ? 34 : 48, height: compact ? 34 : 48)
             VStack(alignment: .leading, spacing: 1) {
                 Text(animal.name)

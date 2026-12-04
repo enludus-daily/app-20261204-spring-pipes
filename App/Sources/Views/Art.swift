@@ -474,10 +474,13 @@ enum Paint {
 }
 
 /// 動物の顔（図鑑・結果・湯船の札）
-struct AnimalFace: View {
+struct AnimalFace: View, Equatable {
     let animal: Animal
     var mood: Mood = .calm
     var locked = false
+
+    static func == (a: AnimalFace, b: AnimalFace) -> Bool { a.animal.id == b.animal.id && a.mood == b.mood && a.locked == b.locked }
+
     var body: some View {
         Canvas { ctx, size in
             let r = min(size.width, size.height) * 0.3
