@@ -182,6 +182,7 @@ struct PieceIcon: View {
 /// 斜面の盤
 struct BoardView: View {
     @Environment(AppModel.self) private var model
+    @Environment(\.accessibilityVoiceOverEnabled) private var voiceOver
     let cell: CGFloat
 
     var body: some View {
@@ -204,7 +205,8 @@ struct BoardView: View {
                     HStack(spacing: 0) {
                         ForEach(0..<Grid.width, id: \.self) { x in
                             let i = Grid.index(x, y)
-                            let open = model.puzzle.isOpenSnow(i)
+                            // マスごとの読み上げは VoiceOver のときだけ（48 マスの要素は UI テストの問い合わせを重くする）
+                            let open = voiceOver && model.puzzle.isOpenSnow(i)
                             Rectangle()
                                 .fill(Color.white.opacity(0.001))
                                 .frame(width: cell, height: cell)
@@ -225,6 +227,9 @@ struct BoardView: View {
         .clipShape(RoundedRectangle(cornerRadius: Theme.radiusM, style: .continuous))
         .overlay(RoundedRectangle(cornerRadius: Theme.radiusM, style: .continuous).stroke(Theme.snowDeep, lineWidth: 1))
         .shadow(color: Theme.firDeep.opacity(0.12), radius: 10, y: 4)
+        .accessibilityElement(children: voiceOver ? .contain : .ignore)
+        .accessibilityLabel(voiceOver ? "" : tr("雪山の斜面の盤", "Snowy slope board"))
+        .accessibilityIdentifier("board")
     }
 
     private func cellLabel(_ i: Int) -> String {

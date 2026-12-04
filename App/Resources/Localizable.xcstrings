@@ -1585,6 +1585,17 @@
         }
       }
     },
+    "雪山の斜面の盤": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snowy slope board"
+          }
+        }
+      }
+    },
     "雪山の湯と沢の水を混ぜて、動物をあたためる": {
       "extractionState": "manual",
       "localizations": {

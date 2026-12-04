@@ -13,19 +13,18 @@ enum MainFlow {
     static let launchArguments: [String] = ["-uiTestFresh"]
 
     /// 1 操作ずつ。各操作のあとに撮る。
-    /// 案内 3 ページ → 今日の 1 面目（2026-12-04：源泉 94°・沢 4°・カピバラ 42°の湯船 1 つ）
-    /// → 棚の曲がり管を選んでマス 20 に置く（向きもそのまま正しい）→ 木の輪の管（マス 15）を回す
-    /// → 残りの 7 手はヒントで進める → 流す → 結果 → 次の湯（2 面目）→ ヒント → 戻す → ホームへ
-    /// → 図鑑 → 閉じる → 過去の日 → 閉じる → 設定 → Pro → 閉じる
+    /// 案内 3 ページ → 今日の 1 面目（2026-12-04：源泉 94°・沢 4°・好み 42°の湯船 1 つ）
+    /// → 棚の曲がり管を選ぶ → 9 手（木の輪の管を 3 つ回す・管を 6 つ置く）はヒントで進める → 流す → 結果
+    /// → 次の湯（2 面目）→ ヒント → 戻す → ホームへ → 図鑑 → 閉じる → 過去の日 → 閉じる → 設定 → Pro → 閉じる
+    /// （マスのタップは、マスの読み上げを VoiceOver のときだけにしたので、ここでは押さない）
     static let steps: [Step] = [
         .tap("main.onboardNext"),
         .tap("main.onboardNext"),
         .tap("main.onboardStart"),
         .tap("main.daily"),
-        .tap("main.shelf.1"), .tap("cell.20"),
-        .tap("cell.15"),
+        .tap("main.shelf.1"),
+        .tap("main.hint"), .tap("main.hint"), .tap("main.hint"), .tap("main.hint"), .tap("main.hint"),
         .tap("main.hint"), .tap("main.hint"), .tap("main.hint"), .tap("main.hint"),
-        .tap("main.hint"), .tap("main.hint"), .tap("main.hint"),
         .tap("main.pour"),
         .tap("main.next"),
         .tap("main.hint"),
